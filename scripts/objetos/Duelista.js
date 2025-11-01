@@ -16,6 +16,7 @@ class Duelista {
             if (carta.nome == nome_carta){
                 this.cartas = this.cartas.filter(cartaUnica => cartaUnica !== carta);
                 try {
+                this.attributos.chakra -= carta.custo_chakra;
                 slot.push(carta);
                 } catch (error) {
                     console.log("O erro foi no " + this.nome)
